@@ -4782,7 +4782,7 @@
             <max>43700</max>
           </filter>
           <filter class='categorical' column='[federated.0xrpjqs0sf2pnw1biyfjx1xamvbc].[none:Calculation_86060977480462339:nk]'>
-            <groupfilter function='level-members' level='[none:Calculation_86060977480462339:nk]' user:ui-enumeration='all' user:ui-marker='enumerate' />
+            <groupfilter function='member' level='[none:Calculation_86060977480462339:nk]' member='&quot;During COVID&quot;' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
           </filter>
           <filter class='categorical' column='[federated.0xrpjqs0sf2pnw1biyfjx1xamvbc].[none:SEVERITY:nk]'>
             <groupfilter function='member' level='[none:SEVERITY:nk]' member='&quot;Fatal accident&quot;' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />

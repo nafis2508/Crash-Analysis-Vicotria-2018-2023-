@@ -1,10 +1,15 @@
 ````markdown
 # Victoria Road Crash Analytics Dashboard (2018–2023)
 
-![Tableau](https://img.shields.io/badge/Tableau-Dashboard-blue)
-![Python](https://img.shields.io/badge/Python-Data%20Cleaning-yellow)
-![Business Intelligence](https://img.shields.io/badge/Business-Intelligence-green)
-![Status](https://img.shields.io/badge/Project-Completed-brightgreen)
+![Tableau](https://img.shields.io/badge/Tableau-Visualisation-E97627?logo=tableau&logoColor=white)
+![Python](https://img.shields.io/badge/Python-Data%20Cleaning-3776AB?logo=python&logoColor=white)
+![Analytics](https://img.shields.io/badge/Analytics-Business%20Intelligence-brightgreen)
+![Status](https://img.shields.io/badge/Status-Completed-success)
+
+## Interactive Tableau Dashboard
+
+[View Interactive Dashboard on Tableau Public](https://public.tableau.com/views/VictoriaRoadCrashAnalyticsDashboard20182023/Dashboard1?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+
 
 ## Project Overview
 
@@ -76,7 +81,7 @@ The project includes:
 
 ## 1. Monthly Crash Count & Severity Trends
 
-![Monthly Crash Trends](visuals/monthly_crash_severity_trends_victoria.png)
+<img src="visuals/monthly_crash_severity_trends_victoria.png" width="1000">
 
 This dashboard analyses monthly crash counts and severe crash percentages between 2018 and 2023. The visual highlights the significant decline in crash activity during COVID lockdown periods and the recovery in post-pandemic years.
 
@@ -88,7 +93,7 @@ This dashboard analyses monthly crash counts and severe crash percentages betwee
 
 ## 2. Victoria Crash Hotspots Geospatial Analysis
 
-![Crash Hotspots](visuals/victoria_crash_hotspots_geospatial_analysis.png)
+<img src="visuals/victoria_crash_hotspots_geospatial_analysis.png" width="1000">
 
 This geospatial dashboard maps crash hotspots across Victoria using latitude and longitude coordinates.
 
@@ -100,7 +105,7 @@ This geospatial dashboard maps crash hotspots across Victoria using latitude and
 
 ## 3. Speed Zone Crash Severity Analysis
 
-![Speed Zone Analysis](visuals/victoria_speed_zone_crash_severity_analysis.png)
+<img src="visuals/victoria_speed_zone_crash_severity_analysis.png" width="1000">
 
 This dashboard examines how crash severity changes across different speed environments.
 
@@ -112,7 +117,7 @@ This dashboard examines how crash severity changes across different speed enviro
 
 ## 4. Vehicle Body Style Crash Severity Analysis
 
-![Vehicle Body Style Analysis](visuals/victoria_vehicle_body_style_crash_severity_analysis.png)
+<img src="visuals/victoria_vehicle_body_style_crash_severity_analysis.png" width="1000">
 
 This dashboard analyses fatal crash distribution across different vehicle body styles.
 
