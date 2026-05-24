@@ -1,99 +1,248 @@
-Crash Analysis in Victoria (2018–2023)
-Overview
+````markdown
+# Victoria Road Crash Analytics Dashboard (2018–2023)
 
-This project explores patterns and severity factors in road crashes across Victoria, Australia between 2018 and 2023. The analysis identifies temporal trends, geographic hotspots, demographic risk factors, and vehicle-related influences on crash severity. The findings support data-driven road safety strategies and policy design.
+![Tableau](https://img.shields.io/badge/Tableau-Dashboard-blue)
+![Python](https://img.shields.io/badge/Python-Data%20Cleaning-yellow)
+![Business Intelligence](https://img.shields.io/badge/Business-Intelligence-green)
+![Status](https://img.shields.io/badge/Project-Completed-brightgreen)
 
-Objectives
+## Project Overview
 
-The main goals of this analysis were to:
+This project analyses Victorian road crash data between 2018 and 2023 to identify crash trends, severity factors, high-risk locations, and demographic risk patterns. The analysis combines Python-based data cleaning with Tableau dashboard development to generate interactive business intelligence style visualisations for road safety analysis.
 
-Examine monthly crash trends and severity changes across the study period.
+The project focuses on:
 
-Map geographic hotspots and highlight high-risk regions.
+- Monthly crash and severity trends
+- Geographic crash hotspots across Victoria
+- Crash severity across speed zones
+- Vehicle body style risk analysis
+- Demographic and behavioural risk factors
+- COVID vs Post-COVID crash behaviour analysis
 
-Analyse crash severity by demographic factors such as age, gender, and safety compliance.
+The findings support data-driven road safety planning, behavioural awareness campaigns, and transport policy decisions.
 
-Explore how vehicle body style and speed environment contribute to crash outcomes.
+---
 
-Apply ethical and transparent data visualisation practices to communicate insights effectively.
+# Business Problem
 
-Tools and Technologies
+Road crashes create major social, economic, and public safety challenges across Victoria. Understanding where crashes occur, who is most affected, and which environmental or behavioural factors contribute to severe outcomes is critical for improving road safety strategies.
 
-Tableau Desktop – interactive dashboards and visual analytics
+This project aims to answer key analytical questions such as:
 
-Python (Pandas, NumPy) – data cleaning and transformation
+- Which regions experience the highest crash density?
+- How did COVID restrictions impact crash frequency and severity?
+- Which speed zones are associated with more severe crashes?
+- Which demographic groups face the highest fatality risk?
+- Which vehicle body styles appear most frequently in fatal crashes?
 
-CSV & Hyper Extracts – cleaned and optimised data sources
+---
 
-Excel – initial validation and review
+# Tools & Technologies
 
-Datasets
+- Tableau Desktop
+- Python
+- Pandas
+- NumPy
+- Jupyter Notebook
+- Geospatial Mapping
+- Data Cleaning & Transformation
+- Business Intelligence & Dashboarding
 
-vic_road_crash_data_cleaned.csv – crash-level data (date, time, location, severity, conditions)
+---
 
-vehicle_cleaned.csv – vehicle information (manufacture year, body style, registration state)
+# Data Sources
 
-person_cleaned.csv – demographic details (age, sex, road user type, helmet/seatbelt use)
+The analysis used three cleaned datasets linked through the common field `Accident No`.
 
-Each dataset was linked in Tableau using the field Accident No for multi-level analysis across crashes, vehicles, and persons.
+## Datasets Used
 
-Data Preparation
+- `vic_road_crash_data_cleaned.csv`
+- `vehicle_cleaned.csv`
+- `person_cleaned.csv`
 
-Converted and standardised date/time fields for trend analysis.
+The repository does not include the original raw datasets due to repository organisation and file management considerations.
 
-Cleaned missing or invalid values (e.g., 85 missing accident times removed).
+The project includes:
 
-Derived Year, Month, Hour, and a calculated field for COVID Period:
+- Cleaned data processing notebooks
+- Tableau dashboard workbook
+- Final analytical report
+- Dashboard visualisations
+- Data dictionary explaining dataset fields and attributes
 
-IF YEAR([Accident Date]) < 2020 THEN "Pre-COVID"
-ELSEIF YEAR([Accident Date]) = 2020 THEN "During COVID"
-ELSE "Post-COVID"
-END
+---
 
+# Dashboard Visualisations
 
-Verified latitude and longitude for accurate mapping.
+## 1. Monthly Crash Count & Severity Trends
 
-Dropped unused columns such as vehicle_power.
+![Monthly Crash Trends](visuals/monthly_crash_severity_trends_victoria.png)
 
-Used Tableau’s Data Interpreter for additional cleaning.
+This dashboard analyses monthly crash counts and severe crash percentages between 2018 and 2023. The visual highlights the significant decline in crash activity during COVID lockdown periods and the recovery in post-pandemic years.
 
-Key Visualisations and Insights
+### Key Insight
 
-Monthly Crash Count & % Severe Crashes – Crashes dropped sharply during 2020 (COVID lockdowns) but recovered post-pandemic; severity proportion remained stable.
+- Crash frequency declined sharply during 2020 lockdown periods while severe crash proportions remained relatively stable.
 
-Crash Hotspots Map – Dense clusters in Melbourne and Geelong; rural crashes less frequent but more fatal due to speed and delayed emergency access.
+---
 
-Severity by Age, Gender & Safety Compliance – Male drivers aged 22–39 most at risk; fatality risk strongly linked to not wearing helmets or seatbelts.
+## 2. Victoria Crash Hotspots Geospatial Analysis
 
-Crash Severity by Speed Zone – 60 km/h urban zones saw the most crashes, but fatality rates rose sharply above 80 km/h.
+![Crash Hotspots](visuals/victoria_crash_hotspots_geospatial_analysis.png)
 
-Crash Severity by Vehicle Body Style – Sedans dominate crash counts; utes, vans, and motorcycles show higher fatality ratios relative to fleet size.
+This geospatial dashboard maps crash hotspots across Victoria using latitude and longitude coordinates.
 
-Ethical Considerations
+### Key Insight
 
-Three ethical principles guided this analysis:
+- Melbourne metropolitan regions recorded the highest crash density, while rural corridors experienced lower crash frequency but higher fatality risk.
 
-Accuracy: Ensured data cleaning and truthful visual representation.
+---
 
-Fairness: Avoided bias in demographic grouping and visual emphasis.
+## 3. Speed Zone Crash Severity Analysis
 
-Common Good: Focused on public awareness, road safety improvement, and responsible communication of findings.
+![Speed Zone Analysis](visuals/victoria_speed_zone_crash_severity_analysis.png)
 
-Conclusion
+This dashboard examines how crash severity changes across different speed environments.
 
-Crash frequency declined during COVID-19 but rose again afterward. Urban centres had higher crash volumes, while rural areas faced greater fatality risk. Male drivers aged 22–39 and unrestrained or unhelmeted riders were most vulnerable. Findings emphasise the need for targeted enforcement, infrastructure improvement, and behavioural safety programs.
+### Key Insight
 
-Repository Structure
-Crash_Analysis_Project/
-├── Cleaned Datasets/
-├── Cleaning Python Notebooks/
-├── Crash_Analysis.twbx
-├── Crash_Analysis.hyper
-├── Final_Report.pdf
+- High-speed rural zones showed fewer crashes overall but significantly higher fatal and serious injury proportions compared with urban zones.
+
+---
+
+## 4. Vehicle Body Style Crash Severity Analysis
+
+![Vehicle Body Style Analysis](visuals/victoria_vehicle_body_style_crash_severity_analysis.png)
+
+This dashboard analyses fatal crash distribution across different vehicle body styles.
+
+### Key Insight
+
+- Sedans, utility vehicles, vans, and motorcycles appeared disproportionately in fatal crash outcomes.
+
+---
+
+# Data Cleaning & Transformation
+
+Python was used extensively for preprocessing and preparing the datasets before importing them into Tableau.
+
+## Cleaning Steps Included
+
+- Date and time standardisation
+- Missing value handling
+- Invalid coordinate correction
+- Feature engineering for year, month, and hour
+- Removal of inconsistent records
+- Text category standardisation
+- Dataset relationship validation
+
+The datasets were then linked in Tableau using `Accident No` to support multi-table analysis.
+
+---
+
+# Key Insights
+
+- Crash counts declined significantly during COVID lockdown periods.
+- Melbourne and Geelong corridors showed the highest crash concentrations.
+- Rural crashes were less frequent but more severe.
+- Male drivers aged 22–39 represented a large share of fatal crashes.
+- Failure to wear helmets or seatbelts strongly correlated with fatal outcomes.
+- High-speed zones were associated with higher fatality rates.
+- Sedans, utility vehicles, and motorcycles showed elevated fatal crash representation.
+
+---
+
+# Repository Structure
+
+```text
+victoria-road-crash-analytics-dashboard/
+│
+├── dashboards/
+│   └── victoria_road_crash_dashboard.twbx
+│
+├── visuals/
+│   ├── monthly_crash_severity_trends_victoria.png
+│   ├── victoria_crash_hotspots_geospatial_analysis.png
+│   ├── victoria_speed_zone_crash_severity_analysis.png
+│   └── victoria_vehicle_body_style_crash_severity_analysis.png
+│
+├── notebooks/
+│   ├── person_data_cleaning.ipynb
+│   ├── vehicle_data_cleaning.ipynb
+│   ├── road_crash_data_cleaning.ipynb
+│   ├── person_data_cleaning.pdf
+│   ├── vehicle_data_cleaning.pdf
+│   └── road_crash_data_cleaning.pdf
+│
+├── reports/
+│   └── victoria_road_crash_analytics_report.pdf
+│
+├── data/
+│   ├── README.md
+│   └── data_dictionary.xlsx
+│
 └── README.md
+````
 
-Author
+---
 
-Muntasir Md Nafis
-Master of Business Analytics – Macquarie University
-📧 md.nafis08@gmail.com
+# Ethical Considerations
+
+This project follows ethical data visualisation principles focused on:
+
+* Accuracy
+* Fair representation
+* Transparency
+* Public benefit
+* Responsible interpretation of crash data
+
+The dashboards were designed to support evidence-based road safety insights without misleading or biased representation.
+
+---
+
+# Future Improvements
+
+Potential future enhancements include:
+
+* Predictive crash severity modelling
+* Real-time dashboard integration
+* Machine learning risk prediction
+* Weather and traffic condition integration
+* Interactive web dashboard deployment
+* Time-of-day crash forecasting
+
+---
+
+# Author
+
+## Muntasir Md Nafis
+
+Master of Business Analytics
+Macquarie University
+
+### Areas of Interest
+
+* Data Analytics
+* Business Intelligence
+* Tableau Dashboarding
+* Predictive Analytics
+* Transport & Operations Analytics
+* Geospatial Data Analysis
+
+---
+
+# Project Outcome
+
+This project demonstrates end-to-end analytics workflow capabilities including:
+
+* Data cleaning and preprocessing
+* Exploratory data analysis
+* Geospatial visualisation
+* Tableau dashboard development
+* Business intelligence reporting
+* Public safety analytics
+
+The project showcases practical skills relevant to data analytics, business intelligence, transport analytics, and dashboard development roles.
+
+```
+```
