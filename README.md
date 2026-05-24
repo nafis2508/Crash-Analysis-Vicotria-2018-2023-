@@ -81,7 +81,9 @@ The project includes:
 
 ## 1. Monthly Crash Count & Severity Trends
 
-<img src="visuals/monthly_crash_severity_trends_victoria.png" width="1000">
+<p align="center">
+  <img src="visuals/monthly_crash_severity_trends_victoria.png" width="1000"/>
+</p>
 
 This dashboard analyses monthly crash counts and severe crash percentages between 2018 and 2023. The visual highlights the significant decline in crash activity during COVID lockdown periods and the recovery in post-pandemic years.
 
@@ -93,7 +95,9 @@ This dashboard analyses monthly crash counts and severe crash percentages betwee
 
 ## 2. Victoria Crash Hotspots Geospatial Analysis
 
-<img src="visuals/victoria_crash_hotspots_geospatial_analysis.png" width="1000">
+<p align="center">
+  <img src="visuals/victoria_crash_hotspots_geospatial_analysis.png" width="1000"/>
+</p>
 
 This geospatial dashboard maps crash hotspots across Victoria using latitude and longitude coordinates.
 
@@ -105,7 +109,9 @@ This geospatial dashboard maps crash hotspots across Victoria using latitude and
 
 ## 3. Speed Zone Crash Severity Analysis
 
-<img src="visuals/victoria_speed_zone_crash_severity_analysis.png" width="1000">
+<p align="center">
+  <img src="visuals/victoria_speed_zone_crash_severity_analysis.png" width="1000"/>
+</p>
 
 This dashboard examines how crash severity changes across different speed environments.
 
@@ -117,7 +123,9 @@ This dashboard examines how crash severity changes across different speed enviro
 
 ## 4. Vehicle Body Style Crash Severity Analysis
 
-<img src="visuals/victoria_vehicle_body_style_crash_severity_analysis.png" width="1000">
+<p align="center">
+  <img src="visuals/victoria_vehicle_body_style_crash_severity_analysis.png" width="1000"/>
+</p>
 
 This dashboard analyses fatal crash distribution across different vehicle body styles.
 
@@ -223,6 +231,7 @@ Potential future enhancements include:
 ## Muntasir Md Nafis
 
 Master of Business Analytics
+
 Macquarie University
 
 ### Areas of Interest
